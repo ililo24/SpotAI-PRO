@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+scikit-learn
+spotipy
+sqlalchemy
+python-dotenv
+joblib
+librosa
+matplotlib
+plotly
+requests
+python-multipart
